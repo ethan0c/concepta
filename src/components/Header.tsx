@@ -192,7 +192,13 @@ export default function Header({ currentPage, theme = "default" }: HeaderProps) 
           {/* Sidebar Header */}
           <div className="flex items-center justify-between p-4 border-b border-gray-100">
             <div className="flex items-center gap-2.5">
-            
+              <Image
+                src="/logo-small.png"
+                alt="Concepta Innovation Services"
+                width={28}
+                height={28}
+                className="h-7 w-7 object-contain"
+              />
               <span className="text-sm font-semibold text-gray-900">
                 Concepta Innovation
               </span>

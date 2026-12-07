@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import { BrainCircuit24Regular, ShieldCheckmark24Regular, CloudArrowUp24Regular, Stack24Regular, ArrowRight24Regular } from "@fluentui/react-icons";
 import Link from "next/link";
 import { PageShell } from "@/components/layout";
-import InternalHeroBackground from "@/components/InternalHeroBackground";
+import { InternalHeroSection } from "@/components/sections";
 
 const solutions = [
   {
@@ -43,30 +43,19 @@ const solutions = [
 
 export default function Solutions() {
   return (
-    <PageShell currentPage="Solutions" headerTheme="light">
-        <section className="relative overflow-hidden pt-[140px] pb-16 sm:pb-20" style={{ background: "var(--color-section-bg-alt)" }}>
-          <InternalHeroBackground />
-          <div className="relative z-10 mx-auto w-full max-w-[1200px] px-4 sm:px-6 lg:px-8">
-            <div className="max-w-[680px]">
-              <p className="hero-animate hero-label text-sm font-medium uppercase tracking-[0.24em] text-[var(--brand-cyan)]">
-                Technology Solutions for Regulated Environments
-              </p>
-              <h1 className="hero-animate delay-1 mt-5 text-3xl sm:text-4xl lg:text-5xl font-semibold leading-tight text-[var(--brand-navy)]">
-                Technology solutions built for secure, governed, and mission-critical environments
-              </h1>
-              <p className="hero-animate delay-3 mt-8 text-base sm:text-lg leading-relaxed text-[var(--color-hero-body-muted)]">
-                Concepta delivers integrated AI, cybersecurity, cloud, and enterprise solutions that strengthen governance, reduce risk, and support secure, scalable operations across government and regulated industries.
-              </p>
-            </div>
-          </div>
-        </section>
+    <PageShell>
+        <InternalHeroSection
+          label="Technology Solutions for Regulated Environments"
+          title="Technology solutions built for secure, governed, and mission-critical environments"
+          description="Concepta delivers integrated AI, cybersecurity, cloud, and enterprise solutions that strengthen governance, reduce risk, and support secure, scalable operations across government and regulated industries."
+        />
 
         {/* Solutions Grid */}
-        <section className="py-16 sm:py-20 lg:py-24 bg-[var(--color-surface-subtle)]">
+        <section className="py-16 sm:py-20 lg:py-24 bg-[var(--color-surface)]">
           <div className="page-container">
             <div className="text-center mb-12">
               <h2 className="text-3xl sm:text-4xl font-semibold concepta-section-heading mb-4">Our Solutions</h2>
-              <p className="text-lg text-gray-600 max-w-3xl mx-auto">
+              <p className="text-lg text-[var(--color-text-muted)] max-w-3xl mx-auto">
                 Solutions designed to help regulated organizations modernize securely, operate with confidence, and maintain strong governance across mission-critical environments.
               </p>
             </div>
@@ -75,10 +64,10 @@ export default function Solutions() {
               {solutions.map((solution, index) => (
                 <motion.div
                   key={solution.title}
-                  initial={{ opacity: 0, y: 20 }}
+                  initial={{ opacity: 0, y: 12 }}
                   whileInView={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.5, delay: index * 0.1 }}
-                  viewport={{ once: true }}
+                  transition={{ duration: 0.4, delay: index * 0.1 }}
+                  viewport={{ once: true, margin: "0px 0px -10% 0px" }}
                   className="concepta-card concepta-card-compact concepta-card-interactive group flex flex-col"
                 >
                   <solution.icon className="concepta-card-icon mb-4" />
@@ -88,7 +77,7 @@ export default function Solutions() {
                   <p className="text-sm font-medium text-[var(--color-primary)] mb-3">
                     {solution.tagline}
                   </p>
-                  <p className="text-sm text-gray-600 leading-relaxed mb-7">
+                  <p className="text-sm text-[var(--color-text-muted)] leading-relaxed mb-7">
                     {solution.description}
                   </p>
                   <Link

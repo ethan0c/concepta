@@ -6,7 +6,7 @@ export default function HeroSection() {
     <section className="hero">
       <HeroBackground />
 
-      <div className="hero-content max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="hero-content page-container">
         <div className="hero-inner flex items-center">
           <div>
             <h1 className="hero-title hero-headline font-semibold tracking-tight">
@@ -20,20 +20,20 @@ export default function HeroSection() {
             <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4">
               <Link
                 href="/contact"
-                className="hero-cta inline-flex items-center justify-center bg-[var(--brand-navy)] text-white text-sm hover:bg-[var(--color-link-hover)]"
+                className="btn btn-primary hero-cta text-sm"
               >
                 Talk to an Expert
-                <svg className="w-4 h-4 ml-2 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <svg className="w-4 h-4 shrink-0" aria-hidden="true" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
                 </svg>
               </Link>
 
               <Link
                 href="/solutions"
-                className="hero-cta inline-flex items-center justify-center border border-[var(--color-primary)] bg-white text-[var(--color-primary)] text-sm hover:bg-blue-50 hover:text-[var(--color-primary-hover)]"
+                className="btn btn-secondary hero-cta text-sm"
               >
                 Explore Our Capabilities
-                <svg className="w-4 h-4 ml-2 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <svg className="w-4 h-4 shrink-0" aria-hidden="true" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
                 </svg>
               </Link>

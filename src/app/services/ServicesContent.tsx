@@ -10,7 +10,7 @@ import {
   ShieldCheckmark24Regular,
 } from "@fluentui/react-icons";
 import { PageShell } from "@/components/layout";
-import InternalHeroBackground from "@/components/InternalHeroBackground";
+import { InternalHeroSection } from "@/components/sections";
 
 interface ServiceItem {
   title: string;
@@ -191,48 +191,32 @@ const techCategories: TechCategory[] = [
 
 export default function Services() {
   return (
-    <PageShell currentPage="Services" headerTheme="light">
-      <section className="relative overflow-hidden pt-[124px] pb-12 sm:pb-14" style={{ background: "var(--color-section-bg-alt)" }}>
-        <InternalHeroBackground />
+    <PageShell>
+      <InternalHeroSection
+        label="Services"
+        title="Modern IT services built for secure, regulated, and mission-critical environments"
+        tagline="AI-enabled. Security-first. Mission-aligned."
+        description="Concepta Innovation Services delivers modern IT solutions designed for government agencies and enterprise organizations that require strong governance, responsible AI, and operational resilience. We help teams modernize confidently while maintaining compliance, security, and mission continuity."
+      />
 
-        <div className="relative z-10 mx-auto w-full max-w-[1200px] px-4 sm:px-6 lg:px-8">
-          <div className="max-w-[680px]">
-            <p className="hero-animate hero-label text-sm font-medium uppercase tracking-[0.24em] text-[var(--brand-cyan)]">
-              Services
-            </p>
-            <h1
-              className="hero-animate delay-1 mt-4 text-2xl sm:text-3xl lg:text-4xl font-semibold leading-tight text-[var(--brand-navy)]"
-            >
-              Modern IT services built for secure, regulated, and mission-critical environments
-            </h1>
-            <p className="hero-animate delay-2 hero-body mt-6 text-base sm:text-lg font-medium leading-relaxed">
-              AI-enabled. Security-first. Mission-aligned.
-            </p>
-            <p className="hero-animate delay-3 mt-6 text-base sm:text-lg leading-relaxed text-[var(--color-hero-body-muted)]">
-              Concepta Innovation Services delivers modern IT solutions designed for government agencies and enterprise organizations that require strong governance, responsible AI, and operational resilience. We help teams modernize confidently while maintaining compliance, security, and mission continuity.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section className="bg-[var(--color-surface-subtle)] py-24">
-        <div className="mx-auto w-full max-w-[1200px] px-4 sm:px-6 lg:px-8">
+      <section className="py-16 sm:py-20 lg:py-24 bg-[var(--color-surface)]">
+        <div className="page-container">
           <motion.h2
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 0, y: 12 }}
             whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5 }}
-            viewport={{ once: true }}
+            transition={{ duration: 0.4 }}
+            viewport={{ once: true, margin: "0px 0px -10% 0px" }}
             className="text-3xl sm:text-4xl font-semibold concepta-section-heading mb-4"
           >
             Our Core Services
           </motion.h2>
 
           <motion.p
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 0, y: 12 }}
             whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.1 }}
-            viewport={{ once: true }}
-            className="text-lg text-gray-600 max-w-[680px]"
+            transition={{ duration: 0.4, delay: 0.1 }}
+            viewport={{ once: true, margin: "0px 0px -10% 0px" }}
+            className="text-lg text-[var(--color-text-muted)] max-w-[680px]"
           >
             AI-enabled, security-first solutions for government and enterprise.
           </motion.p>
@@ -241,10 +225,10 @@ export default function Services() {
             {services.map((service, index) => (
               <motion.article
                 key={service.title}
-                initial={{ opacity: 0, y: 20 }}
+                initial={{ opacity: 0, y: 12 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.45, delay: 0.08 * (index + 1) }}
-                viewport={{ once: true }}
+                transition={{ duration: 0.4, delay: 0.05 * index }}
+                viewport={{ once: true, margin: "0px 0px -10% 0px" }}
                 className="concepta-card concepta-card-compact concepta-card-interactive group"
               >
                 <div className="flex items-center gap-4">
@@ -256,7 +240,7 @@ export default function Services() {
                   </h3>
                 </div>
 
-                <p className="mt-3 text-base text-gray-600 leading-relaxed">
+                <p className="mt-3 text-base text-[var(--color-text-muted)] leading-relaxed">
                   {service.description}
                 </p>
 
@@ -264,7 +248,7 @@ export default function Services() {
                   {service.bullets.map((bullet) => (
                     <li
                       key={bullet}
-                      className="text-sm text-gray-600 leading-relaxed"
+                      className="text-sm text-[var(--color-text-muted)] leading-relaxed"
                     >
                       • {bullet}
                     </li>
@@ -276,34 +260,34 @@ export default function Services() {
         </div>
       </section>
 
-      <section className="bg-[var(--color-surface-muted)] py-24">
-        <div className="mx-auto w-full max-w-[1200px] px-4 sm:px-6 lg:px-8">
+      <section className="py-16 sm:py-20 lg:py-24 bg-[var(--color-surface-subtle)]">
+        <div className="page-container">
           <motion.h2
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 0, y: 12 }}
             whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5 }}
-            viewport={{ once: true }}
+            transition={{ duration: 0.4 }}
+            viewport={{ once: true, margin: "0px 0px -10% 0px" }}
             className="text-3xl sm:text-4xl font-semibold concepta-section-heading mb-4"
           >
             Our Technology Stack
           </motion.h2>
 
           <motion.p
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 0, y: 12 }}
             whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.1 }}
-            viewport={{ once: true }}
-            className="text-lg text-gray-600 max-w-[680px]"
+            transition={{ duration: 0.4, delay: 0.1 }}
+            viewport={{ once: true, margin: "0px 0px -10% 0px" }}
+            className="text-lg text-[var(--color-text-muted)] max-w-[680px]"
           >
             Modern, secure, and enterprise-ready technologies that power our solutions.
           </motion.p>
 
           <motion.p
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 0, y: 12 }}
             whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.15 }}
-            viewport={{ once: true }}
-            className="mt-5 max-w-[980px] text-base text-gray-600 leading-relaxed"
+            transition={{ duration: 0.4, delay: 0.15 }}
+            viewport={{ once: true, margin: "0px 0px -10% 0px" }}
+            className="mt-5 max-w-[980px] text-base text-[var(--color-text-muted)] leading-relaxed"
           >
             Concepta leverages a curated ecosystem of industry-leading platforms, security tools, and development frameworks to deliver secure, scalable, and mission-aligned IT services. Our technology stack reflects our commitment to responsible AI, Zero Trust security, and cloud-native modernization.
           </motion.p>
@@ -312,10 +296,10 @@ export default function Services() {
             {techCategories.map((category, index) => (
               <motion.article
                 key={category.title}
-                initial={{ opacity: 0, y: 16 }}
+                initial={{ opacity: 0, y: 12 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.4, delay: 0.06 * (index + 1) }}
-                viewport={{ once: true }}
+                transition={{ duration: 0.4, delay: 0.05 * index }}
+                viewport={{ once: true, margin: "0px 0px -10% 0px" }}
                 className="concepta-card concepta-card-subtle concepta-card-compact"
               >
                 <h3 className="mb-3 text-lg font-semibold concepta-heading-h3">
@@ -323,7 +307,7 @@ export default function Services() {
                 </h3>
                 <ul className="space-y-2">
                   {category.items.map((item) => (
-                    <li key={item} className="text-sm text-gray-600 leading-relaxed">
+                    <li key={item} className="text-sm text-[var(--color-text-muted)] leading-relaxed">
                       • {item}
                     </li>
                   ))}

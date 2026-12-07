@@ -1,35 +1,24 @@
 # Copilot Instructions
 
-This is a Next.js 15 project for Concepta Innovation Systems, a Microsoft Azure AI Partner specializing in cybersecurity and technology solutions.
+This is the Next.js 15 marketing site for Concepta Innovation Services, a Microsoft Azure AI Partner providing IT and cybersecurity services to government and regulated industries.
 
-## Project Structure
-- Modern Next.js (App Router) application
-- TypeScript for type safety
-- Tailwind CSS for styling
-- Framer Motion for animations
-- Lucide React for icons
+## Stack
+- Next.js 15 App Router, React 19, TypeScript
+- Tailwind CSS v4 (no tailwind.config.ts; tokens are CSS variables in src/app/globals.css)
+- Framer Motion for scroll animations
+- Fluent UI React Icons (`@fluentui/react-icons`)
+- Manrope via next/font
 
-## Design Guidelines
-- Primary color: Deep blue (#0B4BBB) for headers, footers, and CTAs
-- Secondary: White background for main content
-- Accent: Light gray for section backgrounds
-- Mobile-first responsive design
-- Clean, accessible HTML structure
+## Conventions
+Follow src/docs/style-architecture.md. In short:
+- Colours come from the tokens in src/app/globals.css, used as `text-[var(--color-text-muted)]` etc. No Tailwind palette classes and no raw hex in src/app or src/components.
+- Buttons use `btn btn-primary`, `btn btn-secondary` or `btn btn-inverse`.
+- Every route has a server `page.tsx` exporting metadata via `pageMetadata()` from src/lib/seo.ts; client markup goes in a sibling `XContent.tsx`.
+- Pages are wrapped in `PageShell`; internal pages start with `InternalHeroSection`.
+- Company name, phone, email, address and social links come from src/lib/site.ts.
+- New routes are added to src/app/sitemap.ts.
 
-## Key Features
-- Sticky header with scroll-based background transition
-- Smooth scroll animations using Framer Motion
-- Responsive navigation with mobile menu
-- Professional corporate styling
-- Contact forms and newsletter signup
-- News/blog section
-
-## Components
-- Header with logo, navigation, search, and contact info
-- Hero section with compelling messaging
-- Solutions showcase
-- Professional services grid
-- News & events section
-- Footer with contact information
-
-When making changes, maintain the professional, modern aesthetic and ensure all interactions are smooth and accessible.
+## Checks
+- `npm run lint`
+- `npm run lint:colors`
+- `npm run build`

@@ -8,6 +8,8 @@ const HEX_REGEX = /#[0-9A-Fa-f]{6}\b/g;
 
 const ALLOWLIST_FILES = new Set([
   path.join("src", "app", "layout.tsx"),
+  // Rendered to a PNG outside the page's CSS, so it cannot read the tokens.
+  path.join("src", "app", "opengraph-image.tsx"),
 ]);
 
 function walk(dir, fileList = []) {

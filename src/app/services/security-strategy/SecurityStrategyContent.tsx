@@ -8,7 +8,7 @@ import { InternalHeroSection } from "@/components/sections";
 
 export default function SecurityStrategy() {
   return (
-    <PageShell currentPage="Services" headerTheme="light">
+    <PageShell>
         <InternalHeroSection
           label="Security strategies that protect mission-critical systems and data"
           title="Cybersecurity & Zero Trust Architecture"
@@ -16,7 +16,7 @@ export default function SecurityStrategy() {
         />
 
         {/* G&J Pepsi Case Study - Featured */}
-        <section className="py-12 sm:py-20 bg-[var(--color-surface-subtle)]">
+        <section className="py-16 sm:py-20 lg:py-24 bg-[var(--color-surface)]">
           <div className="page-container">
             <div className="text-center mb-16">
               <div className="inline-block bg-[var(--color-primary)] text-white px-4 py-1 text-sm font-medium mb-4">
@@ -37,7 +37,7 @@ export default function SecurityStrategy() {
                     Cybersecurity Resilience Case Study
                   </p>
 
-                  <div className="prose prose-lg text-gray-700 mb-6">
+                  <div className="prose prose-lg text-[var(--color-text)] mb-6">
                     <p className="mb-4 text-lg">
                       G&J Pepsi-Cola Bottlers avoided both loss of data and ransom payment when a ransomware attack threatened the company in 2021. It credits Microsoft Azure and Microsoft Security for saving the day.
                     </p>
@@ -46,11 +46,11 @@ export default function SecurityStrategy() {
                     </p>
                   </div>
 
-                  <div className="concepta-card concepta-card-tight bg-white">
-                    <p className="text-base text-gray-900 font-medium mb-2">
+                  <div className="concepta-card concepta-card-tight bg-[var(--color-surface)]">
+                    <p className="text-base text-[var(--color-text-strong)] font-medium mb-2">
                       Key Outcomes:
                     </p>
-                    <ul className="text-base text-gray-700 space-y-1">
+                    <ul className="text-base text-[var(--color-text)] space-y-1">
                       <li>• Zero data loss - no ransom paid</li>
                       <li>• Microsoft Azure and Security deployment</li>
                       <li>• Complete system recovery</li>
@@ -64,10 +64,10 @@ export default function SecurityStrategy() {
                   <h4 className="text-xl font-semibold concepta-heading-h4 mb-4">
                     Microsoft Azure & Security Partnership
                   </h4>
-                  <p className="text-gray-600 mb-6">
+                  <p className="text-[var(--color-text-muted)] mb-6">
                     Leveraging Microsoft&apos;s comprehensive security solutions to protect against ransomware and cyber threats.
                   </p>
-                  <Link href="/contact" className="concepta-button inline-flex items-center gap-2 bg-[var(--brand-navy)] hover:bg-[var(--color-link-hover)] text-white px-6 py-3 font-medium transition-colors">
+                  <Link href="/contact" className="btn btn-primary px-6 py-3">
                     Get in Touch
                     <ArrowRight24Regular className="w-4 h-4 shrink-0" />
                   </Link>
@@ -79,7 +79,7 @@ export default function SecurityStrategy() {
               <h2 className="text-4xl concepta-section-heading mb-6">
                 Cybersecurity Insights & Resources
               </h2>
-              <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+              <p className="text-xl text-[var(--color-text-muted)] max-w-3xl mx-auto">
                 Expert guidance and proven strategies to strengthen your security posture
               </p>
             </div>
@@ -87,10 +87,10 @@ export default function SecurityStrategy() {
             <div className="grid lg:grid-cols-3 gap-8">
               {/* Microsoft Digital Defense Report */}
               <motion.div
-                initial={{ opacity: 0, y: 20 }}
+                initial={{ opacity: 0, y: 12 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.1 }}
-                viewport={{ once: true }}
+                transition={{ duration: 0.4, delay: 0.1 }}
+                viewport={{ once: true, margin: "0px 0px -10% 0px" }}
                 className="concepta-card"
               >
                 <div className="text-sm text-[var(--color-primary)] font-medium mb-3 flex items-center">
@@ -100,7 +100,7 @@ export default function SecurityStrategy() {
                 <h3 className="text-xl font-medium concepta-heading-h3 mb-4">
                   Microsoft Digital Defense Report
                 </h3>
-                <p className="text-gray-600 mb-6 leading-relaxed">
+                <p className="text-[var(--color-text-muted)] mb-6 leading-relaxed">
                   Do you know what your current cybersecurity landscape looks
                   like? Can you gauge how at-risk your business is? Read the
                   Microsoft Digital Defense Report to get answers to these
@@ -130,10 +130,10 @@ export default function SecurityStrategy() {
 
               {/* Zero Trust Defense */}
               <motion.div
-                initial={{ opacity: 0, y: 20 }}
+                initial={{ opacity: 0, y: 12 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.2 }}
-                viewport={{ once: true }}
+                transition={{ duration: 0.4, delay: 0.1 }}
+                viewport={{ once: true, margin: "0px 0px -10% 0px" }}
                 className="concepta-card"
               >
                 <div className="text-sm text-[var(--color-primary)] font-medium mb-3 flex items-center">
@@ -143,7 +143,7 @@ export default function SecurityStrategy() {
                 <h3 className="text-xl font-medium concepta-heading-h3 mb-4">
                   How to Use Zero Trust to Defend Against Cyberattacks
                 </h3>
-                <p className="text-gray-600 mb-6 leading-relaxed">
+                <p className="text-[var(--color-text-muted)] mb-6 leading-relaxed">
                   A changing economy can lead to IT cutbacks and can put
                   pressure on security programs. But did you know that you can
                   use the right technologies to gain unexpected wins even in
@@ -172,10 +172,10 @@ export default function SecurityStrategy() {
 
               {/* US LBM Case Study */}
               <motion.div
-                initial={{ opacity: 0, y: 20 }}
+                initial={{ opacity: 0, y: 12 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.3 }}
-                viewport={{ once: true }}
+                transition={{ duration: 0.4, delay: 0.1 }}
+                viewport={{ once: true, margin: "0px 0px -10% 0px" }}
                 className="concepta-card"
               >
                 <div className="text-sm text-[var(--color-primary)] font-medium mb-3 flex items-center">
@@ -186,7 +186,7 @@ export default function SecurityStrategy() {
                   US LBM Remodels its Cybersecurity by Centralizing IT with
                   Microsoft Security
                 </h3>
-                <p className="text-gray-600 mb-6 leading-relaxed">
+                <p className="text-[var(--color-text-muted)] mb-6 leading-relaxed">
                   Building supplier US LMB had acquired many different
                   businesses, all of which had independently managed IT
                   organizations and disparate security solutions. Even worse,
@@ -195,8 +195,8 @@ export default function SecurityStrategy() {
                   for a complete SIEM and extended detection and response
                   solution and achieved a better than benchmark security score.
                 </p>
-                <div className="bg-[var(--color-surface-muted)] p-4 mb-6 border border-gray-200">
-                  <p className="text-sm text-gray-800">
+                <div className="bg-[var(--color-surface-muted)] p-4 mb-6 border border-[var(--color-border)]">
+                  <p className="text-sm text-[var(--color-text-strong)]">
                     <strong>Result:</strong> Better than benchmark security
                     score achieved through integrated XDR and SIEM solution.
                   </p>
@@ -227,13 +227,13 @@ export default function SecurityStrategy() {
                 <h3 className="text-2xl font-medium mb-4">
                   Ready to Transform Your Security Posture? 
                 </h3>
-                <p className="text-blue-100 mb-6 max-w-2xl mx-auto">
+                <p className="text-[var(--color-on-dark-soft)] mb-6 max-w-2xl mx-auto">
                   Sign up for our mailing list for details—and reach out to
                   learn more about how we can help your company benefit from an
                   integrated XDR and SIEM solution.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                  <Link href="/contact" className="concepta-button inline-block bg-white text-[var(--color-primary)] px-8 py-3 font-medium hover:bg-gray-100 transition-colors">
+                  <Link href="/contact" className="btn btn-inverse px-8 py-3">
                     Contact Us Today
                   </Link>
                 </div>
@@ -243,13 +243,13 @@ export default function SecurityStrategy() {
         </section>
 
         {/* Artificial Intelligence Solutions */}
-        <section className="py-16 sm:py-20 lg:py-24 bg-[var(--color-surface-muted)]">
+        <section className="py-16 sm:py-20 lg:py-24 bg-[var(--color-surface-subtle)]">
           <div className="page-container">
             <div className="text-center mb-16">
               <h2 className="text-4xl concepta-section-heading mb-6">
                 Artificial Intelligence Solutions
               </h2>
-              <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+              <p className="text-xl text-[var(--color-text-muted)] max-w-3xl mx-auto">
                 Leverage the power of AI to transform your business operations and enhance productivity
               </p>
             </div>
@@ -264,10 +264,10 @@ export default function SecurityStrategy() {
                 <h3 className="text-2xl font-semibold concepta-heading-h3 mb-4">
                   Insights from Copilot Early Users
                 </h3>
-                <p className="text-gray-600 mb-4 leading-relaxed">
+                <p className="text-[var(--color-text-muted)] mb-4 leading-relaxed">
                   Copilot sets a new baseline – one where every employee gains the skills to write, design, code, analyze data, and more. If you want to see how Copilot is driving measurable business value for organizations that have fully adopted the technology, check out the latest research.
                 </p>
-                <p className="text-gray-600 mb-6 leading-relaxed">
+                <p className="text-[var(--color-text-muted)] mb-6 leading-relaxed">
                   As a Microsoft Partner, we can help you realize these productivity gains by readying your processes and people for the AI-powered future of work. Reach out to learn more today.
                 </p>
                 <Link href="/contact" className="text-[var(--color-primary)] hover:text-[var(--color-primary-hover)] font-medium inline-flex items-center group">
@@ -287,10 +287,10 @@ export default function SecurityStrategy() {
                 <h3 className="text-2xl font-semibold concepta-heading-h3 mb-4">
                   Day in the Life of an Executive
                 </h3>
-                <p className="text-gray-600 mb-4 leading-relaxed">
+                <p className="text-[var(--color-text-muted)] mb-4 leading-relaxed">
                   As a busy executive, it&apos;s hard to get ahead at work. But imagine what you could accomplish with an AI-powered assistant at your disposal. You may have a tight schedule, but Copilot for Microsoft 365 can help you achieve more between meetings.
                 </p>
-                <p className="text-gray-600 mb-6 leading-relaxed">
+                <p className="text-[var(--color-text-muted)] mb-6 leading-relaxed">
                   Watch the video to see how executives use Copilot to stay focused throughout their workday. As a Microsoft Partner, we can help you achieve these results and more. Unleash productivity today.
                 </p>
                 <Link href="/contact" className="text-[var(--color-primary)] hover:text-[var(--color-primary-hover)] font-medium inline-flex items-center group">
@@ -310,7 +310,7 @@ export default function SecurityStrategy() {
                 <h3 className="text-2xl font-semibold concepta-heading-h3 mb-4">
                   How to Onboard Copilot, Your Everyday Work Companion
                 </h3>
-                <p className="text-gray-600 mb-6 leading-relaxed">
+                <p className="text-[var(--color-text-muted)] mb-6 leading-relaxed">
                   There&apos;s art and science to using Copilot for Microsoft 365. It&apos;s not enough to merely turn Copilot on – your people need guidance on how to build new skills that help them get the most out of generative AI. Learn how you can navigate your AI journey with confidence by working with a Microsoft Partner to ready your organization for the new AI-powered era of work. Read the eBook for more insights.
                 </p>
                 <Link href="/contact" className="text-[var(--color-primary)] hover:text-[var(--color-primary-hover)] font-medium inline-flex items-center group">
@@ -323,28 +323,28 @@ export default function SecurityStrategy() {
 
               {/* AI Agents & Workflow Automation */}
               <div className="concepta-card concepta-card-brand text-white">
-                <div className="text-sm text-blue-100 font-medium mb-3 flex items-center">
-                  <div className="w-2 h-2 bg-white mr-2"></div>
+                <div className="text-sm text-[var(--color-on-dark-soft)] font-medium mb-3 flex items-center">
+                  <div className="w-2 h-2 bg-[var(--color-surface)] mr-2"></div>
                   AI AUTOMATION
                 </div>
                 <h3 className="text-2xl font-semibold mb-4">
                   AI Agents & Workflow Automation
                 </h3>
-                <p className="text-lg text-blue-100 mb-4">
+                <p className="text-lg text-[var(--color-on-dark-soft)] mb-4">
                   Empowering Intelligent Operations with Concepta Innovation Services
                 </p>
-                <p className="text-blue-100 mb-6 leading-relaxed">
+                <p className="text-[var(--color-on-dark-soft)] mb-6 leading-relaxed">
                   In today&apos;s fast-evolving digital landscape, AI agents are transforming how businesses operate—automating tasks, enhancing decision-making, and improving productivity. At Concepta Innovation Services, we specialize in deploying AI-powered solutions that align with your mission, scale with your growth, and deliver measurable impact.
                 </p>
                 <div className="bg-white/10 p-4 mb-6 border border-white/20">
                   <p className="text-white font-medium">
                     Ready to Transform with AI Agents?
                   </p>
-                  <p className="text-blue-100 text-sm mt-2">
+                  <p className="text-[var(--color-on-dark-soft)] text-sm mt-2">
                     Let Concepta Innovation Services help you design, deploy, and optimize AI-powered workflows that drive results.
                   </p>
                 </div>
-                <Link href="/contact" className="concepta-button inline-block bg-white text-[var(--color-primary)] hover:bg-gray-100 px-6 py-3 font-medium transition-colors">
+                <Link href="/contact" className="btn btn-inverse px-6 py-3">
                   Schedule a Consultation
                 </Link>
               </div>
@@ -353,13 +353,13 @@ export default function SecurityStrategy() {
         </section>
 
         {/* Transition Applications to Cloud */}
-        <section className="py-16 sm:py-20 lg:py-24 bg-white">
+        <section className="py-16 sm:py-20 lg:py-24 bg-[var(--color-surface)]">
           <div className="page-container">
             <div className="text-center mb-16">
               <h2 className="text-4xl concepta-section-heading mb-6">
                 Transition Applications to Cloud
               </h2>
-              <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+              <p className="text-xl text-[var(--color-text-muted)] max-w-3xl mx-auto">
                 Modernize your infrastructure with cloud migration and Microsoft Security solutions
               </p>
             </div>
@@ -374,24 +374,24 @@ export default function SecurityStrategy() {
                 <h3 className="text-2xl font-semibold concepta-heading-h3 mb-4">
                   Bank Boosts Growth with Cloud Adoption and Microsoft Security
                 </h3>
-                <p className="text-gray-700 mb-4 leading-relaxed">
+                <p className="text-[var(--color-text)] mb-4 leading-relaxed">
                   When a bank aspires to faster growth, security can be a highly effective accelerator. Georgia Banking Company exemplifies the success that&apos;s possible with a tightly connected security tool set.
                 </p>
-                <p className="text-gray-700 mb-6 leading-relaxed">
+                <p className="text-[var(--color-text)] mb-6 leading-relaxed">
                   It completed its cloud transformation within 13 months and gained scalable security and efficiency by replacing a collection of disconnected products with Microsoft Security solutions.
                 </p>
-                <div className="concepta-card concepta-card-tight bg-white mb-6">
-                  <p className="text-gray-900 font-medium mb-2">
+                <div className="concepta-card concepta-card-tight bg-[var(--color-surface)] mb-6">
+                  <p className="text-[var(--color-text-strong)] font-medium mb-2">
                     Key Results:
                   </p>
-                  <ul className="text-gray-700 space-y-1">
+                  <ul className="text-[var(--color-text)] space-y-1">
                     <li>• 13-month cloud transformation</li>
                     <li>• Scalable security implementation</li>
                     <li>• Enhanced operational efficiency</li>
                     <li>• Integrated Microsoft Security suite</li>
                   </ul>
                 </div>
-                <p className="text-gray-700 mb-6 leading-relaxed">
+                <p className="text-[var(--color-text)] mb-6 leading-relaxed">
                   As a Microsoft partner, we can help your security operations team achieve similar results, with deeply integrated security solutions that span your entire digital estate. Read the story.
                 </p>
                 <Link href="/contact" className="text-[var(--color-primary)] hover:text-[var(--color-primary-hover)] font-medium inline-flex items-center group">
@@ -411,14 +411,14 @@ export default function SecurityStrategy() {
                 <h3 className="text-2xl font-semibold concepta-heading-h3 mb-4">
                   Data Protection Across Your Multicloud Estate
                 </h3>
-                <p className="text-gray-700 mb-6 leading-relaxed">
+                <p className="text-[var(--color-text)] mb-6 leading-relaxed">
                   How many clouds does your business use? Is your data protected across them all? Find out how the right technology solutions can help you extend security across the clouds and cloud services your business relies on—and what we can do to help you get there.
                 </p>
-                <div className="concepta-card concepta-card-tight bg-white mb-6">
-                  <p className="text-gray-900 font-medium mb-2">
+                <div className="concepta-card concepta-card-tight bg-[var(--color-surface)] mb-6">
+                  <p className="text-[var(--color-text-strong)] font-medium mb-2">
                     Multicloud Security Benefits:
                   </p>
-                  <ul className="text-gray-700 space-y-1">
+                  <ul className="text-[var(--color-text)] space-y-1">
                     <li>• Unified security across all cloud platforms</li>
                     <li>• Centralized monitoring and management</li>
                     <li>• Consistent policy enforcement</li>
@@ -437,13 +437,13 @@ export default function SecurityStrategy() {
         </section>
 
         {/* Additional Security Services */}
-        <section className="py-16 sm:py-20 lg:py-24 bg-[var(--color-surface-muted)]">
+        <section className="py-16 sm:py-20 lg:py-24 bg-[var(--color-surface-subtle)]">
           <div className="page-container">
             <div className="text-center mb-16">
               <h2 className="text-3xl concepta-section-heading mb-4">
                 Our Security Services
               </h2>
-              <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+              <p className="text-xl text-[var(--color-text-muted)] max-w-3xl mx-auto">
                 Comprehensive cybersecurity solutions tailored to your
                 organization&apos;s needs
               </p>
@@ -451,17 +451,17 @@ export default function SecurityStrategy() {
 
             <div className="grid lg:grid-cols-3 gap-8">
               <motion.div
-                initial={{ opacity: 0, y: 20 }}
+                initial={{ opacity: 0, y: 12 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.1 }}
-                viewport={{ once: true }}
+                transition={{ duration: 0.4, delay: 0.1 }}
+                viewport={{ once: true, margin: "0px 0px -10% 0px" }}
                 className="concepta-card text-center"
               >
                 <ShieldCheckmark24Regular className="concepta-page-icon mx-auto mb-6 text-[var(--color-link)]" />
                 <h3 className="text-xl concepta-heading-h3 mb-4">
                   Security Assessment
                 </h3>
-                <p className="text-gray-600 mb-6">
+                <p className="text-[var(--color-text-muted)] mb-6">
                   Comprehensive security audits and vulnerability assessments to
                   identify and address security gaps in your infrastructure.
                 </p>
@@ -474,17 +474,17 @@ export default function SecurityStrategy() {
               </motion.div>
 
               <motion.div
-                initial={{ opacity: 0, y: 20 }}
+                initial={{ opacity: 0, y: 12 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.2 }}
-                viewport={{ once: true }}
+                transition={{ duration: 0.4, delay: 0.1 }}
+                viewport={{ once: true, margin: "0px 0px -10% 0px" }}
                 className="concepta-card text-center"
               >
                 <LockClosedIcon className="concepta-page-icon mx-auto mb-6 text-[var(--color-link)]" />
                 <h3 className="text-xl concepta-heading-h3 mb-4">
                   Zero Trust Implementation
                 </h3>
-                <p className="text-gray-600 mb-6">
+                <p className="text-[var(--color-text-muted)] mb-6">
                   Design and implement zero-trust security architectures to
                   protect your organization from modern cyber threats.
                 </p>
@@ -497,15 +497,15 @@ export default function SecurityStrategy() {
               </motion.div>
 
               <motion.div
-                initial={{ opacity: 0, y: 20 }}
+                initial={{ opacity: 0, y: 12 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.3 }}
-                viewport={{ once: true }}
+                transition={{ duration: 0.4, delay: 0.1 }}
+                viewport={{ once: true, margin: "0px 0px -10% 0px" }}
                 className="concepta-card text-center"
               >
                 <Eye24Regular className="concepta-page-icon mx-auto mb-6 text-[var(--color-link)]" />
                 <h3 className="text-xl concepta-heading-h3 mb-4">24/7 Monitoring</h3>
-                <p className="text-gray-600 mb-6">
+                <p className="text-[var(--color-text-muted)] mb-6">
                   Continuous security monitoring and threat detection with rapid
                   response capabilities to protect your business.
                 </p>

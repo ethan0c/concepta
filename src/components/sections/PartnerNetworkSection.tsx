@@ -1,11 +1,15 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import { motion } from "framer-motion";
 
 interface Partner {
   name: string;
   src: string;
+  /** intrinsic pixel size of the source file, so the browser can reserve space */
+  width: number;
+  height: number;
   displayHeight: number;
   /** px of extra horizontal padding inside the logo safe-area */
   padX: number;
@@ -17,6 +21,8 @@ const partners: Partner[] = [
   {
     name: "Microsoft AI Cloud Partner",
     src: "/assets/partners/microsoft-ai-cloud-partner.svg",
+    width: 360,
+    height: 88,
     displayHeight: 48,
     padX: 10,
     fullColor: true,
@@ -24,6 +30,8 @@ const partners: Partner[] = [
   {
     name: "AWS",
     src: "/assets/partners/aws-logo.png",
+    width: 2400,
+    height: 2400,
     displayHeight: 40,
     padX: 8,
     fullColor: false,
@@ -31,6 +39,8 @@ const partners: Partner[] = [
   {
     name: "Google Cloud",
     src: "/assets/partners/google-cloud-logo.jpg",
+    width: 840,
+    height: 569,
     displayHeight: 40,
     padX: 8,
     fullColor: false,
@@ -38,6 +48,8 @@ const partners: Partner[] = [
   {
     name: "Cisco",
     src: "/assets/partners/cisco-logo.png",
+    width: 3840,
+    height: 2160,
     displayHeight: 40,
     padX: 8,
     fullColor: false,
@@ -45,6 +57,8 @@ const partners: Partner[] = [
   {
     name: "NetApp",
     src: "/assets/partners/netapp-logo.jpg",
+    width: 840,
+    height: 1005,
     displayHeight: 40,
     padX: 8,
     fullColor: false,
@@ -52,6 +66,8 @@ const partners: Partner[] = [
   {
     name: "AvePoint",
     src: "/assets/partners/avepoint-logo.png",
+    width: 1000,
+    height: 225,
     displayHeight: 40,
     padX: 8,
     fullColor: false,
@@ -60,12 +76,6 @@ const partners: Partner[] = [
 
 function PartnerLogo({ partner }: { partner: Partner }) {
   const [errored, setErrored] = useState(false);
-
-  const imgStyle: React.CSSProperties = {
-    height: partner.displayHeight,
-    width: "auto",
-    display: "block",
-  };
 
   if (errored) {
     // Text fallback: clean, legible brandname until asset file is added
@@ -80,11 +90,13 @@ function PartnerLogo({ partner }: { partner: Partner }) {
   }
 
   return (
-    // eslint-disable-next-line @next/next/no-img-element
-    <img
+    <Image
       src={partner.src}
       alt={partner.name}
-      style={imgStyle}
+      width={partner.width}
+      height={partner.height}
+      sizes="160px"
+      style={{ height: partner.displayHeight, width: "auto" }}
       className={
         partner.fullColor
           ? "concepta-logo-full"
@@ -97,25 +109,25 @@ function PartnerLogo({ partner }: { partner: Partner }) {
 
 export default function PartnerNetworkSection() {
   return (
-    <section className="py-16 sm:py-20 lg:py-24 bg-[var(--color-surface-subtle)]">
+    <section className="py-16 sm:py-20 lg:py-24 bg-[var(--color-surface)]">
       <div className="page-container">
         {/* Header */}
         <div className="max-w-3xl mb-12 sm:mb-16">
           <motion.h2
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 0, y: 12 }}
             whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-            viewport={{ once: true }}
+            transition={{ duration: 0.4 }}
+            viewport={{ once: true, margin: "0px 0px -10% 0px" }}
             className="text-3xl sm:text-4xl font-semibold concepta-section-heading mb-4"
           >
             Our Partner Network
           </motion.h2>
           <motion.p
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 0, y: 12 }}
             whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.1 }}
-            viewport={{ once: true }}
-            className="text-base sm:text-lg text-gray-600 leading-relaxed"
+            transition={{ duration: 0.4, delay: 0.1 }}
+            viewport={{ once: true, margin: "0px 0px -10% 0px" }}
+            className="text-base sm:text-lg text-[var(--color-text-muted)] leading-relaxed"
           >
             Trusted relationships with leading technology providers strengthen our ability to deliver secure, scalable, and compliant solutions.
           </motion.p>
@@ -123,10 +135,10 @@ export default function PartnerNetworkSection() {
 
         {/* Logo row */}
         <motion.div
-          initial={{ opacity: 0, y: 16 }}
+          initial={{ opacity: 0, y: 12 }}
           whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.2 }}
-          viewport={{ once: true }}
+          transition={{ duration: 0.4, delay: 0.1 }}
+          viewport={{ once: true, margin: "0px 0px -10% 0px" }}
           className="flex flex-wrap items-center gap-x-10 gap-y-8 sm:gap-x-14"
         >
           {partners.map((partner) => (
@@ -144,9 +156,9 @@ export default function PartnerNetworkSection() {
         <motion.p
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
-          transition={{ duration: 0.6, delay: 0.35 }}
-          viewport={{ once: true }}
-          className="mt-10 sm:mt-12 text-xs sm:text-sm text-gray-400 leading-relaxed max-w-2xl"
+          transition={{ duration: 0.4, delay: 0.1 }}
+          viewport={{ once: true, margin: "0px 0px -10% 0px" }}
+          className="mt-10 sm:mt-12 text-xs sm:text-sm text-[var(--color-text-subtle)] leading-relaxed max-w-2xl"
         >
           Certified partnerships that enhance our capabilities across AI, cloud, cybersecurity, and modern infrastructure.
         </motion.p>

@@ -7,7 +7,7 @@ import { InternalHeroSection } from "@/components/sections";
 
 export default function ITSupport() {
   return (
-    <PageShell currentPage="Services" headerTheme="light">
+    <PageShell>
         <InternalHeroSection
           label="Responsive IT support that keeps organizations running"
           title="Service Desk & IT Operations Support"
@@ -15,13 +15,13 @@ export default function ITSupport() {
         />
 
         {/* Our Services */}
-        <section className="py-16 sm:py-20 lg:py-24 bg-[var(--color-surface-subtle)]">
+        <section className="py-16 sm:py-20 lg:py-24 bg-[var(--color-surface)]">
           <div className="page-container">
             <div className="text-center mb-12">
               <h2 className="text-3xl sm:text-4xl font-semibold concepta-section-heading mb-4">
                 Our Services
               </h2>
-              <p className="text-lg text-gray-600 max-w-3xl mx-auto">
+              <p className="text-lg text-[var(--color-text-muted)] max-w-3xl mx-auto">
                 Explore our comprehensive IT support offerings designed to keep your business running smoothly
               </p>
             </div>
@@ -30,10 +30,10 @@ export default function ITSupport() {
             <div className="grid gap-8 md:grid-cols-2">
               {/* Managed Desktop Services */}
               <motion.div
-                initial={{ opacity: 0, y: 20 }}
+                initial={{ opacity: 0, y: 12 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.1 }}
-                viewport={{ once: true }}
+                transition={{ duration: 0.4, delay: 0.1 }}
+                viewport={{ once: true, margin: "0px 0px -10% 0px" }}
                 className="concepta-card concepta-card-compact"
               >
                 <div className="flex items-center mb-6">
@@ -42,7 +42,7 @@ export default function ITSupport() {
                     Managed Desktop Services
                   </h3>
                 </div>
-                <ul className="space-y-3 text-gray-700 text-sm sm:text-base">
+                <ul className="space-y-3 text-[var(--color-text)] text-sm sm:text-base">
                   <li className="flex items-start">
                     <span className="text-[var(--color-primary)] mr-3 mt-0.5">✓</span>
                     <div>
@@ -60,10 +60,10 @@ export default function ITSupport() {
 
               {/* Cybersecurity Services */}
               <motion.div
-                initial={{ opacity: 0, y: 20 }}
+                initial={{ opacity: 0, y: 12 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.2 }}
-                viewport={{ once: true }}
+                transition={{ duration: 0.4, delay: 0.1 }}
+                viewport={{ once: true, margin: "0px 0px -10% 0px" }}
                 className="concepta-card concepta-card-compact"
               >
                 <div className="flex items-center mb-6">
@@ -72,7 +72,7 @@ export default function ITSupport() {
                     Cybersecurity Services
                   </h3>
                 </div>
-                <ul className="space-y-3 text-gray-700 text-sm sm:text-base">
+                <ul className="space-y-3 text-[var(--color-text)] text-sm sm:text-base">
                   <li className="flex items-start">
                     <span className="text-[var(--color-primary)] mr-3 mt-0.5">✓</span>
                     <div>
@@ -96,10 +96,10 @@ export default function ITSupport() {
 
               {/* Backup and Disaster Recovery */}
               <motion.div
-                initial={{ opacity: 0, y: 20 }}
+                initial={{ opacity: 0, y: 12 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.3 }}
-                viewport={{ once: true }}
+                transition={{ duration: 0.4, delay: 0.1 }}
+                viewport={{ once: true, margin: "0px 0px -10% 0px" }}
                 className="concepta-card concepta-card-compact"
               >
                 <div className="flex items-center mb-6">
@@ -108,7 +108,7 @@ export default function ITSupport() {
                     Backup & Disaster Recovery
                   </h3>
                 </div>
-                <ul className="space-y-3 text-gray-700 text-sm sm:text-base">
+                <ul className="space-y-3 text-[var(--color-text)] text-sm sm:text-base">
                   <li className="flex items-start">
                     <span className="text-[var(--color-primary)] mr-3 mt-0.5">✓</span>
                     <div>
@@ -126,10 +126,10 @@ export default function ITSupport() {
 
               {/* Managed Network Services */}
               <motion.div
-                initial={{ opacity: 0, y: 20 }}
+                initial={{ opacity: 0, y: 12 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.4 }}
-                viewport={{ once: true }}
+                transition={{ duration: 0.4, delay: 0.1 }}
+                viewport={{ once: true, margin: "0px 0px -10% 0px" }}
                 className="concepta-card concepta-card-compact"
               >
                 <div className="flex items-center mb-6">
@@ -138,7 +138,7 @@ export default function ITSupport() {
                     Managed Network Services
                   </h3>
                 </div>
-                <ul className="space-y-3 text-gray-700 text-sm sm:text-base">
+                <ul className="space-y-3 text-[var(--color-text)] text-sm sm:text-base">
                   <li className="flex items-start">
                     <span className="text-[var(--color-primary)] mr-3 mt-0.5">✓</span>
                     <div>

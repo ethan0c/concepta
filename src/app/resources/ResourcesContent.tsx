@@ -4,8 +4,8 @@ import { motion } from 'framer-motion'
 import Image from 'next/image'
 import Link from 'next/link'
 import { ShieldCheckmark24Regular, BrainCircuit24Regular, CloudArrowUp24Regular, LockClosed24Regular, ArrowRight24Regular } from "@fluentui/react-icons";
-import InternalHeroBackground from '@/components/InternalHeroBackground'
 import { PageShell } from '@/components/layout'
+import { InternalHeroSection } from "@/components/sections";
 
 const topics = [
   {
@@ -194,30 +194,19 @@ const industryResources = [
 
 export default function Resources() {
   return (
-    <PageShell currentPage="Resources" headerTheme="light">
-      <section className="relative overflow-hidden pt-[140px] pb-16 sm:pb-20" style={{ background: "var(--color-section-bg-alt)" }}>
-        <InternalHeroBackground />
-        <div className="relative z-10 mx-auto w-full max-w-[1200px] px-4 sm:px-6 lg:px-8">
-          <div className="max-w-[680px]">
-            <p className="hero-animate hero-label text-sm font-medium uppercase tracking-[0.24em]">
-              Knowledge Center
-            </p>
-            <h1 className="hero-animate delay-1 mt-5 text-3xl sm:text-4xl lg:text-5xl font-semibold leading-tight text-[var(--brand-navy)]">
-              Resources & Insights
-            </h1>
-            <p className="hero-animate delay-3 mt-8 text-base sm:text-lg leading-relaxed text-[var(--color-hero-body-muted)]">
-              Insights, strategies, and real‑world outcomes across cybersecurity, AI, cloud, and compliance—designed for organizations operating in secure, regulated, and mission‑critical environments.
-            </p>
-          </div>
-        </div>
-      </section>
+    <PageShell>
+      <InternalHeroSection
+        label="Knowledge Center"
+        title="Resources & Insights"
+        description="Insights, strategies, and real‑world outcomes across cybersecurity, AI, cloud, and compliance—designed for organizations operating in secure, regulated, and mission‑critical environments."
+      />
 
         {/* Topic Areas */}
-        <section className="py-16 sm:py-20 lg:py-24 bg-[var(--color-surface-subtle)]">
+        <section className="py-16 sm:py-20 lg:py-24 bg-[var(--color-surface)]">
           <div className="page-container">
             <div className="text-center mb-12">
               <h2 className="text-3xl sm:text-4xl font-semibold concepta-section-heading mb-4">Areas of Expertise</h2>
-              <p className="text-lg text-gray-600 max-w-3xl mx-auto">
+              <p className="text-lg text-[var(--color-text-muted)] max-w-3xl mx-auto">
                 Deep domain knowledge across the capabilities that matter most to regulated organizations.
               </p>
             </div>
@@ -226,19 +215,19 @@ export default function Resources() {
               {topics.map((topic, index) => (
                 <motion.div
                   key={topic.title}
-                  initial={{ opacity: 0, y: 20 }}
+                  initial={{ opacity: 0, y: 12 }}
                   whileInView={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.6, delay: index * 0.1 }}
-                  viewport={{ once: true }}
+                  transition={{ duration: 0.4, delay: index * 0.1 }}
+                  viewport={{ once: true, margin: "0px 0px -10% 0px" }}
                   className="concepta-card concepta-card-compact border-l-4 border-l-[var(--color-link)] bg-[linear-gradient(145deg,#ffffff_0%,#f4f8ff_100%)]"
                 >
                   <div className="flex items-center gap-3 mb-4">
                     <topic.icon className="concepta-card-icon text-[var(--color-link)]" />
-                    <span className="text-xs text-[var(--color-link)] bg-blue-50 px-2.5 py-1 font-semibold uppercase tracking-wider">{topic.category}</span>
+                    <span className="text-xs text-[var(--color-link)] bg-[var(--color-primary-tint)] px-2.5 py-1 font-semibold uppercase tracking-wider">{topic.category}</span>
                   </div>
                   <h3 className="text-xl font-semibold concepta-heading-h3 mb-3">{topic.title}</h3>
-                  <p className="text-gray-600 mb-6 text-sm leading-relaxed">{topic.description}</p>
-                  <ul className="space-y-2 text-sm text-gray-600 mb-6">
+                  <p className="text-[var(--color-text-muted)] mb-6 text-sm leading-relaxed">{topic.description}</p>
+                  <ul className="space-y-2 text-sm text-[var(--color-text-muted)] mb-6">
                     {topic.points.map((point) => (
                       <li key={point} className="flex items-start gap-2">
                         <span className="mt-[6px] h-1.5 w-1.5 rounded-full bg-[var(--color-link)] shrink-0" />
@@ -260,11 +249,11 @@ export default function Resources() {
         </section>
 
         {/* Case Studies */}
-        <section className="py-16 sm:py-20 lg:py-24 bg-white">
+        <section className="py-16 sm:py-20 lg:py-24 bg-[var(--color-surface-subtle)]">
           <div className="page-container">
             <div className="text-center mb-12">
               <h2 className="text-3xl sm:text-4xl font-semibold concepta-section-heading mb-4">Client Outcomes</h2>
-              <p className="text-lg text-gray-600 max-w-3xl mx-auto">
+              <p className="text-lg text-[var(--color-text-muted)] max-w-3xl mx-auto">
                 Real results from organizations that partnered with Concepta and Microsoft to strengthen security and modernize operations.
               </p>
             </div>
@@ -273,18 +262,18 @@ export default function Resources() {
               {caseStudies.map((study, index) => (
                 <motion.div
                   key={study.title}
-                  initial={{ opacity: 0, y: 20 }}
+                  initial={{ opacity: 0, y: 12 }}
                   whileInView={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.6, delay: index * 0.1 }}
-                  viewport={{ once: true }}
+                  transition={{ duration: 0.4, delay: index * 0.1 }}
+                  viewport={{ once: true, margin: "0px 0px -10% 0px" }}
                   className="concepta-card concepta-card-subtle border-t-4 border-t-[var(--color-link)]"
                 >
-                  <span className="text-xs text-[var(--color-link)] bg-blue-100 px-2.5 py-1 font-semibold uppercase">{study.category}</span>
+                  <span className="text-xs text-[var(--color-link)] bg-[var(--color-primary-tint-strong)] px-2.5 py-1 font-semibold uppercase">{study.category}</span>
                   <h3 className="text-lg font-semibold concepta-heading-h3 mt-4 mb-3">{study.title}</h3>
-                  <p className="text-gray-600 text-sm mb-6 leading-relaxed">{study.description}</p>
-                  <div className="concepta-card concepta-card-tight bg-white">
+                  <p className="text-[var(--color-text-muted)] text-sm mb-6 leading-relaxed">{study.description}</p>
+                  <div className="concepta-card concepta-card-tight bg-[var(--color-surface)]">
                     <p className="text-sm text-[var(--color-link)] mb-1">Result</p>
-                    <p className="text-sm text-gray-900 font-medium">{study.result}</p>
+                    <p className="text-sm text-[var(--color-text-strong)] font-medium">{study.result}</p>
                   </div>
                 </motion.div>
               ))}
@@ -293,11 +282,11 @@ export default function Resources() {
         </section>
 
         {/* Microsoft AI & Security Insights */}
-        <section className="py-16 sm:py-20 lg:py-24 bg-[var(--color-surface-subtle)]">
+        <section className="py-16 sm:py-20 lg:py-24 bg-[var(--color-surface)]">
           <div className="page-container">
             <div className="text-center mb-12">
               <h2 className="text-3xl sm:text-4xl font-semibold concepta-section-heading mb-4">Microsoft AI & Security Insights</h2>
-              <p className="text-lg text-gray-600 max-w-3xl mx-auto">
+              <p className="text-lg text-[var(--color-text-muted)] max-w-3xl mx-auto">
                 Authoritative Microsoft resources that support AI governance, agentic AI adoption, and modern cybersecurity practices in regulated environments.
               </p>
             </div>
@@ -305,19 +294,19 @@ export default function Resources() {
             <div className="space-y-12">
               {msInsights.map((group) => (
                 <div key={group.subsection}>
-                  <h3 className="text-xl font-semibold text-[var(--color-primary)] mb-6 pb-3 border-b border-blue-200">{group.subsection}</h3>
+                  <h3 className="text-xl font-semibold text-[var(--color-primary)] mb-6 pb-3 border-b border-[var(--color-border-tint)]">{group.subsection}</h3>
                   <div className="grid md:grid-cols-2 gap-6">
                     {group.items.map((item, index) => (
                       <motion.div
                         key={item.title}
-                        initial={{ opacity: 0, y: 20 }}
+                        initial={{ opacity: 0, y: 12 }}
                         whileInView={{ opacity: 1, y: 0 }}
-                        transition={{ duration: 0.5, delay: index * 0.1 }}
-                        viewport={{ once: true }}
+                        transition={{ duration: 0.4, delay: index * 0.1 }}
+                        viewport={{ once: true, margin: "0px 0px -10% 0px" }}
                         className="concepta-card concepta-card-compact border-l-4 border-l-blue-200"
                       >
                         <h4 className="text-base font-semibold concepta-heading-h4 mb-2">{item.title}</h4>
-                        <p className="text-sm text-gray-600 leading-relaxed">{item.description}</p>
+                        <p className="text-sm text-[var(--color-text-muted)] leading-relaxed">{item.description}</p>
                       </motion.div>
                     ))}
                   </div>
@@ -328,11 +317,11 @@ export default function Resources() {
         </section>
 
         {/* Multi-Cloud & Industry Resources */}
-        <section className="py-16 sm:py-20 lg:py-24 bg-white">
+        <section className="py-16 sm:py-20 lg:py-24 bg-[var(--color-surface-subtle)]">
           <div className="page-container">
             <div className="text-center mb-12">
               <h2 className="text-3xl sm:text-4xl font-semibold concepta-section-heading mb-4">Multi-Cloud & Industry Resources</h2>
-              <p className="text-lg text-gray-600 max-w-3xl mx-auto">
+              <p className="text-lg text-[var(--color-text-muted)] max-w-3xl mx-auto">
                 Curated resources from AWS, Google Cloud, NIST, CISA, and other trusted organizations to support secure, compliant modernization.
               </p>
             </div>
@@ -341,16 +330,16 @@ export default function Resources() {
               {industryResources.map((group, groupIndex) => (
                 <motion.div
                   key={group.category}
-                  initial={{ opacity: 0, y: 20 }}
+                  initial={{ opacity: 0, y: 12 }}
                   whileInView={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.5, delay: groupIndex * 0.1 }}
-                  viewport={{ once: true }}
+                  transition={{ duration: 0.4, delay: groupIndex * 0.1 }}
+                  viewport={{ once: true, margin: "0px 0px -10% 0px" }}
                   className="concepta-card concepta-card-compact border-l-4 border-l-[var(--color-link)]"
                 >
                   <h3 className="text-lg font-semibold text-[var(--color-primary)] mb-4">{group.category}</h3>
                   <ul className="space-y-2">
                     {group.items.map((item) => (
-                      <li key={item} className="text-sm text-gray-600 flex items-start gap-2">
+                      <li key={item} className="text-sm text-[var(--color-text-muted)] flex items-start gap-2">
                         <span className="mt-[6px] h-1.5 w-1.5 rounded-full bg-[var(--color-link)] shrink-0" />
                         <span>{item}</span>
                       </li>
@@ -363,11 +352,11 @@ export default function Resources() {
         </section>
 
         {/* Frameworks & Standards */}
-        <section className="py-16 sm:py-20 lg:py-24 bg-[var(--color-surface-muted)]">
+        <section className="py-16 sm:py-20 lg:py-24 bg-[var(--color-surface)]">
           <div className="page-container">
             <div className="text-center mb-12">
               <h2 className="text-3xl sm:text-4xl font-semibold concepta-section-heading mb-4">Frameworks & Standards</h2>
-              <p className="text-lg text-gray-600 max-w-3xl mx-auto">
+              <p className="text-lg text-[var(--color-text-muted)] max-w-3xl mx-auto">
                 Our solutions align with leading industry frameworks and regulatory requirements.
               </p>
             </div>
@@ -376,10 +365,10 @@ export default function Resources() {
               {frameworks.map((framework, index) => (
                 <motion.div
                   key={framework.name}
-                  initial={{ opacity: 0, y: 20 }}
+                  initial={{ opacity: 0, y: 12 }}
                   whileInView={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.5, delay: index * 0.05 }}
-                  viewport={{ once: true }}
+                  transition={{ duration: 0.4, delay: index * 0.05 }}
+                  viewport={{ once: true, margin: "0px 0px -10% 0px" }}
                   className="flex flex-col items-center text-center"
                 >
                   {framework.href ? (
@@ -409,7 +398,7 @@ export default function Resources() {
                       title={framework.desc}
                     />
                   )}
-                  <h3 className="mt-2 text-xs font-medium uppercase tracking-wide text-gray-500">
+                  <h3 className="mt-2 text-xs font-medium uppercase tracking-wide text-[var(--color-text-subtle)]">
                     {framework.href ? (
                       <a href={framework.href} target="_blank" rel="noopener noreferrer" className="hover:text-[var(--color-link)] transition-colors">
                         {framework.name}

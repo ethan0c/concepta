@@ -1,6 +1,6 @@
-# Concepta Innovation Systems
+# Concepta Innovation Services
 
-A modern, responsive Next.js website for **Concepta Innovation Systems**, a Microsoft Azure AI Partner specializing in cybersecurity and technology solutions for government and enterprise clients.
+A modern, responsive Next.js website for **Concepta Innovation Services**, a Microsoft Azure AI Partner specializing in cybersecurity and technology solutions for government and enterprise clients.
 
 ## Features
 
@@ -19,7 +19,7 @@ A modern, responsive Next.js website for **Concepta Innovation Systems**, a Micr
 - **Language**: TypeScript
 - **Styling**: Tailwind CSS
 - **Animations**: Framer Motion
-- **Icons**: Fluent UI React Icons + Lucide React
+- **Icons**: Fluent UI React Icons
 - **Deployment**: Ready for Vercel/Azure
 
 ## Getting Started
@@ -59,14 +59,17 @@ src/
 │   ├── solutions/
 │   ├── privacy/
 │   └── terms/
-└── components/
-	├── layout/
-	└── sections/
+├── components/
+│   ├── layout/
+│   └── sections/
+└── lib/
+    ├── site.ts
+    └── seo.ts
 ```
 
 ## Sections
 
-- **Header**: Logo, navigation, search, contact info, CTA button
+- **Header**: Logo, navigation, phone link, CTA button
 - **Hero**: Main headline and company description with static branded visual
 - **Solutions**: Core capability and offering overviews
 - **Services**: Detailed cybersecurity, IT support, and architecture services
@@ -75,10 +78,10 @@ src/
 
 ## Customization
 
-The website uses Tailwind CSS for styling with custom colors defined in `tailwind.config.ts`:
-- Primary: `#0B4BBB` (Concepta Blue)
-- Background: White
-- Accent: Light gray
+- **Colours, radius and fonts** are design tokens in `src/app/globals.css` under `:root`. Change a token there and it applies site-wide. There is no `tailwind.config.ts`; the project uses Tailwind CSS v4.
+- **Company details** (name, phone, email, address, social links) live in `src/lib/site.ts` and feed the header, footer, contact page and search-engine metadata.
+- **Page titles and descriptions** are set in each route's `page.tsx` with `pageMetadata()` from `src/lib/seo.ts`. New routes also need a line in `src/app/sitemap.ts`.
+- See `src/docs/style-architecture.md` for the conventions.
 
 ## Deployment
 
